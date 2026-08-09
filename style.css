@@ -1,0 +1,135 @@
+* {
+}
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+}
+header {
+    background: #2563eb;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+header button {
+    background: white;
+    color: #2563eb;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.btn, button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.btn {
+    text-decoration: none;
+}
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+.card {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.card h3 {
+}
+    margin-bottom: 15px;
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+.login-container {
+    background: white;
+    width: 350px;
+    margin: 100px auto;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+}
+.login-container h1 {
+    margin-bottom: 20px;
+}
+.login-container h2 {
+    margin-bottom: 20px;
+}
+.login-container input,
+.medicine-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+.login-container button {
+    width: 100%;
+    margin: 15px 0;
+}
+.login-container a {
+    color: #2563eb;
+    text-decoration: none;
+}
+.dashboard {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.medicine-form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px 0 40px;
+}
+.medicine-form button {
+    margin-top: 10px;
+}
+.medicine-card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.medicine-card h3 {
+    margin-bottom: 10px;
+}
+.status {
+    margin-top: 10px;
+    font-weight: bold;
+}
