@@ -63,6 +63,25 @@ Medicine-Reminder-and-Tracking-System/
 └── .gitignore
 ```
 
+
+Medicine-Reminder-and-Tracking-System/
+│
+├── Android-App/
+│   └── app/
+│       └── src/
+│
+├── Python-Backend/
+│   ├── main.py
+│   └── requirements.txt
+│
+├── Web/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── screenshots/
+└── README.md
+
 ## 📸 Screenshots
 
 Application screenshots will be added here.
